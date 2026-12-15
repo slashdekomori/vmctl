@@ -102,7 +102,6 @@ It verifies `SHA256SUMS`, renames the staging dir into `<image>/<version>`, then
 
 ## Caveats
 
-- Tested against fake `qm`/`pvesh`; not yet run on a real Proxmox node.
 - `import-from=` needs Proxmox 8.x.
 - `qm create --sshkeys <file>` passes a file path; if your version wants key text, change `writeSSHKeys` / `buildCreateArgs` in `qm.go`.
 - `qm resize` errors if the disk is not larger than the image's disk; use `+10G` for relative growth.
