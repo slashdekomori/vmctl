@@ -1,0 +1,6 @@
+# The smallest valid declaration (no cloud-init network, Proxmox defaults for the rest).
+name: ?
+vmid: auto
+image: debian-13-wired@20261208.9   # pinned; bare name = latest
+storage: local-lvm
+bridge: vmbr0

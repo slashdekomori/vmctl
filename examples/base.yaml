@@ -1,0 +1,22 @@
+# vmctl declaration: copy this file, edit it, run:
+#   vmctl create web-01.yaml --name web-01 --ip 10.0.0.21/24
+#
+# "?" = must be given as a flag.  "auto" = next free vmid.
+# Remove a line to leave that option to Proxmox defaults.
+name: ?
+vmid: auto
+image: debian-13-wired
+storage: local-lvm
+cores: 2
+memory: 2048
+disk: 20G
+bridge: vmbr0
+ip: ?          # CIDR or dhcp
+gw: 10.0.0.1
+user: debian
+ssh_keys:
+  - /root/.ssh/id_ed25519.pub
+start: true
+extra:
+  agent: 1
+  scsihw: virtio-scsi-single
