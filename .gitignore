@@ -21,11 +21,3 @@ credentials*
 secrets*
 *.secret
 *.token
-
-# Editor / OS noise
-.DS_Store
-Thumbs.db
-*.swp
-*.swo
-.idea/
-.vscode/
